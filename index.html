@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Oscilador No Lineal</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Simulador Oscilador No Lineal</h1>
+
+<canvas id="canvas" width="600" height="300"></canvas>
+
+<div class="controls">
+    <label>Amplitud (A): <input type="range" id="amplitud" min="10" max="150" value="80"></label>
+    <label>Frecuencia (w): <input type="range" id="frecuencia" min="0.01" max="0.2" step="0.01" value="0.05"></label>
+    <label>No linealidad (k): <input type="range" id="noLineal" min="0" max="0.01" step="0.001" value="0.003"></label>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
